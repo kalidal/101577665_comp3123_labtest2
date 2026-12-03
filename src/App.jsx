@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from "react";
 import SearchBar from "./components/SearchBar";
 import WeatherCard from "./components/WeatherCard";
-import { getWeather } from "./services/weatherService";
+import { getWeather } from "./services/WeatherService";
 import "./App.css";
 
 function App() {
