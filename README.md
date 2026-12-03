@@ -1,16 +1,104 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# WeatherApp- COMP3123 Lab Test 2
 
-Currently, two official plugins are available:
+## Student Information
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Student ID: 101577665
+- Course: COMP3123
+- Project: Lab Test 2
+- GitHub: https://github.com/kalidal/101577665_comp3123_labtest2
 
-## React Compiler
+## Project Description
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+WeatherApp is a React application that displays
+current weather information for different cities.
 
-## Expanding the Oxlint configuration
+Users can search for a city and view its current
+temperature, weather conditions, humidity, wind
+speed and other weather information.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+
+- React
+- JavaScript
+- HTML
+- CSS
+- OpenWeatherMap API
+- Fetch API
+- RxJS
+- Vite
+
+## API Used
+
+OpenWeatherMap Current Weather API.
+
+https://openweathermap.org/current
+
+## Application Features
+
+- Search weather by city.
+- Display current temperature in Celsius.
+- Display weather conditions and icons.
+- Show humidity and wind speed.
+- Show atmospheric pressure.
+- Show minimum and maximum temperatures.
+- Display visibility and cloud coverage.
+- Handle loading and error messages.
+
+## Installation Instructions
+
+1. Clone the repository.
+
+   git clone https://github.com/kalidal/101577665_comp3123_labtest2.git
+
+2. Navigate to the project.
+
+   cd 101577665_comp3123_labtest2
+
+3. Install dependencies.
+
+   npm install
+
+4. Create a .env file in the project root.
+
+5. Add your OpenWeatherMap API key.
+
+   VITE_OPENWEATHER_API_KEY=YOUR_API_KEY
+
+6. Start the application.
+
+   npm run dev
+
+## Production Build
+
+Run:
+
+npm run build
+
+## Screenshots
+
+Add screenshots of the application below.
+
+### Main Weather Dashboard
+
+![Weather Dashboard](screenshots/dashboard.png)
+
+### Invalid Search
+
+![Invalid Search](screenshots/invalid.png)
+
+### Postman API Response
+
+![Postman Response](screenshots/postman.png)
+
+## Hosting
+
+Hosted using Vercel.
+
+Deployment URL: ADD_YOUR_VERCEL_URL_HERE
+
+## Notes
+
+The application uses the OpenWeatherMap current
+weather endpoint. Weather results depend on the
+API response and the city entered by the user.
