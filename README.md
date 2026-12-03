@@ -77,7 +77,7 @@ npm run build
 
 ## Screenshots
 
-Add screenshots of the application below.
+ Screenshots of the application:
 
 ### Main Weather Dashboard
 
