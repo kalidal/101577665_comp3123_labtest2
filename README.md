@@ -95,7 +95,7 @@ Add screenshots of the application below.
 
 Hosted using Vercel.
 
-Deployment URL: ADD_YOUR_VERCEL_URL_HERE
+Deployment URL: https://101577665-comp3123-labtest2-plum.vercel.app/
 
 ## Notes
 
